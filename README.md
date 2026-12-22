@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 
 [在 B 站观看视频](https://www.bilibili.com/video/BV1aZUdzDEEu/)
 
-[在 YouTube 观看视频](https://youtu.be/SOeqZCrMXBo)
+[在 YouTube 观看视频](https://youtu.be/KT06icRyWso)
 
 ## 安装说明
 
