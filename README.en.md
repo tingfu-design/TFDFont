@@ -1,4 +1,4 @@
-# Illustrator Free Font Filtering Plugin
+# Illustrator Free Font Filtering Plugin TFDFont
 
 > TFDFont currently supports Windows only.
 
