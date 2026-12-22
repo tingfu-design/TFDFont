@@ -1,6 +1,10 @@
 # TFDFont
 Illustrator 免费字体筛选插件
 
+<img src="./手动修改的封面2.jpg" alt="TFDFont 封面" width="400">
+
+## 视频
+[在 B 站观看视频](https://www.bilibili.com/video/BV1aZUdzDEEu/)
 
 ## 安装说明
 
@@ -11,3 +15,6 @@ Illustrator 免费字体筛选插件
 1. 退出 Illustrator，解压 TFDFont-v1.0.2.zip。
 2. 把解压得到的 TFDFont 文件夹整个复制到 `%APPDATA%\Adobe\CEP\extensions\`。
 3. 启动 Illustrator，点击「窗口 → 扩展功能 → 免费字体」。
+
+
+<img src="./TFDFont-contact-20261222.jpg" alt="联系方式" width="400">
