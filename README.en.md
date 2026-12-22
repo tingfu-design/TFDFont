@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 
 [Watch on Bilibili](https://www.bilibili.com/video/BV1aZUdzDEEu/)
 
-[Watch on YouTube](https://youtu.be/SOeqZCrMXBo)
+[Watch on YouTube](https://youtu.be/KT06icRyWso)
 
 ## Installation
 
