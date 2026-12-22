@@ -4,6 +4,9 @@ Illustrator 免费字体筛选插件
 <img src="./手动修改的封面.jpg" alt="TFDFont 封面" width="400">
 
 ## 插件介绍
+
+https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
+
 [在 B 站观看视频](https://www.bilibili.com/video/BV1aZUdzDEEu/)
 
 [在 YouTube 观看视频](https://youtu.be/SOeqZCrMXBo)
