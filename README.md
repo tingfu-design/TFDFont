@@ -1,4 +1,9 @@
-# Illustrator 免费字体筛选插件
+# Illustrator 免费字体筛选插件 TFDFont
+
+> TFDFont 目前仅支持 Windows。
+>
+> 中文 | [English](README.en.md)
+
 TFDFont v1.0
 
 <img src="./TFDFont-cover-3x1.jpg" alt="TFDFont 封面" width="960">
