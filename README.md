@@ -1,7 +1,7 @@
 # TFDFont
 Illustrator 免费字体筛选插件
 
-<img src="./手动修改的封面.jpg" alt="TFDFont 封面" width="400">
+<img src="./TFDFont-cover-3x1.jpg" alt="TFDFont 封面" width="960">
 
 ## 插件介绍
 
