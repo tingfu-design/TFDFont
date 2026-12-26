@@ -19,7 +19,7 @@ jobs:
           file=TFDFont-Mac-v1.0.0.zip
           sha=bb443582b6b83c1e729ea5f56623370b5e5532435a26cc598510ab375edff8fc
           gh release view v1.0.2 --json tagName,assets --jq '.tagName, .assets[].name'
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/Releases/$file?ref=c78790bbdf8b7b4640c877d66f6815ea06c44350" > "$file"
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/tingfu-design/TFDFont/c78790bbdf8b7b4640c877d66f6815ea06c44350/Releases/$file" -o "$file"
           echo "$sha  $file" | sha256sum -c -
           gh release upload v1.0.2 "$file"
           gh release download v1.0.2 -p "$file" -D verify
