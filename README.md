@@ -1,4 +1,4 @@
-# Illustrator 免费字体筛选插件 TFDFont
+# illustrator 免费字体筛选插件 TFDFont
 
 > 支持 Windows 和 macOS。
 >
