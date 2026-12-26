@@ -1,4 +1,4 @@
-# Illustrator Free Font Filtering Plugin TFDFont
+# illustrator Free Font Filtering Plugin TFDFont
 
 > Available for Windows and macOS.
 
@@ -30,7 +30,7 @@ Download: [Releases](https://github.com/tingfu-design/TFDFont/releases)
 
 ### macOS v1.0.0
 
-[Download TFDFont-Mac-v1.0.0.zip](https://github.com/tingfu-design/TFDFont/raw/refs/heads/main/Releases/TFDFont-Mac-v1.0.0.zip)
+Download: [Releases](https://github.com/tingfu-design/TFDFont/releases)
 
 Tested on Apple Silicon with Illustrator 2025 (29.0.0).
 
