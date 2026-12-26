@@ -35,9 +35,9 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 已在 Apple Silicon Mac 上使用 Illustrator 2025（29.0.0）实测。
 
 1. 退出 Illustrator，解压下载的 ZIP 文件。
-2. 打开访达，按 ⇧⌘G，前往 `~/Library/Application Support/Adobe/CEP/extensions/`，将解压得到的整个 `TFDFont` 文件夹复制到这里。
+2. 打开访达，按 ⇧⌘G，前往 `~/Library/Application Support/Adobe/CEP/extensions`，将解压得到的整个 `TFDFont` 文件夹复制到这里。
 3. 启动 Illustrator，选择「窗口 → 扩展功能 → 免费字体」。
 
-找不到安装目录时，请前往 `~/Library/Application Support/Adobe/`，依次新建缺少的 `CEP` 和 `extensions` 文件夹。
+找不到安装目录时，请前往 `~/Library/Application Support/Adobe`，依次新建缺少的 `CEP` 和 `extensions` 文件夹。
 
 <img src="./TFDFont-contact-20261222.jpg" alt="联系方式" width="400">
