@@ -35,9 +35,9 @@ Download: [Releases](https://github.com/tingfu-design/TFDFont/releases)
 Tested on Apple Silicon with Illustrator 2025 (29.0.0).
 
 1. Quit Illustrator and unzip the download.
-2. In Finder, press ⇧⌘G and go to `~/Library/Application Support/Adobe/CEP/extensions/`. Copy the entire `TFDFont` folder there.
+2. In Finder, press ⇧⌘G and go to `~/Library/Application Support/Adobe/CEP/extensions`. Copy the entire `TFDFont` folder there.
 3. Open Illustrator and select Window → Extensions → 免费字体 (Free Fonts).
 
-If needed, create the `CEP` and `extensions` folders under `~/Library/Application Support/Adobe/`.
+If needed, create the `CEP` and `extensions` folders under `~/Library/Application Support/Adobe`.
 
 <img src="./TFDFont-contact-20261222.jpg" alt="Contact information" width="400">
