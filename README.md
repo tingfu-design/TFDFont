@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 
 ### macOS v1.0.0
 
-[下载 TFDFont-Mac-v1.0.0.zip](https://github.com/tingfu-design/TFDFont/raw/refs/heads/main/Releases/TFDFont-Mac-v1.0.0.zip)
+下载：[Releases](https://github.com/tingfu-design/TFDFont/releases)
 
 已在 Apple Silicon Mac 上使用 Illustrator 2025（29.0.0）实测。
 
