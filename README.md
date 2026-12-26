@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 
 ## 安装说明
 
-### Windows v1.0.2
+### TFDFont-Windows v1.0.2
 
 适用版本：Windows 版 Illustrator 2023、2024、2025、2026。
 
@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/13615cdb-4c74-4c41-ac8b-71d7d9f1d60a
 2. 把解压得到的 TFDFont 文件夹整个复制到 `%APPDATA%\Adobe\CEP\extensions\`。
 3. 启动 Illustrator，点击「窗口 → 扩展功能 → 免费字体」。
 
-### macOS v1.0.0
+### TFDFont-macOS v1.0.0
 
 下载：[Releases](https://github.com/tingfu-design/TFDFont/releases)
 
